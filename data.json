@@ -2350,5 +2350,16 @@
     "groupTitle": "",
     "chains": "bsc",
     "tags": "Defi,AI"
-  }
+  },
+{
+  "name": "BSC Token Creator",
+  "logo": "https://cryptomero.com/wp-content/uploads/2026/12/favicon4-cryptomero-2-4040.png",
+  "category": "Development",
+  "groupTitle": "Token Creation",
+  "website": "https://cryptomero.com/en/create-bep20-token-bnb-chain-bsc/",
+  "desc": "No-code BEP-20 token creator for BNB Smart Chain. Launch a token in minutes from a simple form: name, symbol, supply, logo, description and links. Optional modules include mint/burn rights, anti-whale caps, trading closed at launch, transaction taxes with holder redistribution, supply splitting across up to 5 addresses, and a free testnet trial. Open a PancakeSwap V2 market in one click and lock liquidity with built-in PinkLock V2. Every fee is shown before you connect a wallet, the contract is verified on BscScan, and the base contract is fixed-supply, tax-free and ownerless — the safest default for buyers. Referral program pays 20% of the service fee in BNB.",
+  "annotations": "email: contact@cryptomero.com, company: Cryptomero, note: new groupTitle 'Token Creation' requested",
+  "chains": "bsc",
+  "tags": "DeFi"
+}
 ]
